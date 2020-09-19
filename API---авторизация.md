@@ -1,4 +1,4 @@
-## api/v1/auth/token
+## /v1/auth/token
 | Параметр  | Значение  | 
 |:----------|:----------|
 | Method    | POST      |
@@ -28,7 +28,7 @@
 	"RqUid": "d5ab3356-f4b4-11ea-adc1-0242ac120002",
 }
 ```
-## api/v1/auth
+## /v1/auth
 | Параметр  | Значение  | 
 |:----------|:----------|
 | Method    | POST      |
@@ -56,7 +56,7 @@ HTTPStatus.ok
 }
 ```
 
-## api/v1/email/sendMagicLink
+## /v1/email/sendMagicLink
 | Параметр  | Значение  | 
 |:----------|:----------|
 | Method    | POST      |
