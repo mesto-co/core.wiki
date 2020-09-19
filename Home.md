@@ -1,4 +1,5 @@
 Документация по проекту co.mesto.core
+### [Постановка задачи на первую итерацию](https://github.com/mesto-co/core/wiki/Постановка-задачи)
 # API
 ## [API - авторизация](https://github.com/mesto-co/core/wiki/API---авторизация)
 ## [API - пользователи](https://github.com/mesto-co/core/wiki/API---Пользователи)
