@@ -69,7 +69,7 @@
 }
 ```
 
-`
+```
 Заглушка списка каналов
 [
   {
@@ -121,4 +121,4 @@
 	"url":"https://openland.com/mail/BPV0ZljYQjTvK4ePVpYVfOXVwl"
   }
 ]
-`
+```
