@@ -54,6 +54,7 @@ HTTPStatus.ok
 	"tokenId": "magic-link-jwt",
 	"RqUid": "d5ab3356-f4b4-11ea-adc1-0242ac120002",
 }
+```
 
 ## api/v1/email/sendMagicLink
 | Параметр  | Значение  | 
