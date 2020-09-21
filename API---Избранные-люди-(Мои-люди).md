@@ -1,3 +1,5 @@
+[пробы ссылки на карточку](https://github.com/orgs/mesto-co/projects/9#card-45454732)
+
 ## /api/v1/user/favorites/user/userId
 | Параметр  | Значение  | 
 |:----------|:----------|
