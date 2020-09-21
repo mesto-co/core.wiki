@@ -10,7 +10,8 @@
 - Удаляем magic-link-jwt токен из таблицы UserToken
 - Проверяем что пользователь не в black list
 - Генерируем AccessToken, RefreshToken
-- RefreshToken записать в БД
+- Удалить запись из таблицы RefreshToken по переданному sessionId
+- RefreshToken c переданным sessionId записать в БД
 - Вернуть в ответ AccessToken и RefreshToken
 
 ### Пример запроса
@@ -18,6 +19,39 @@
 ```
 {
 	"RqUid": "d5ab3356-f4b4-11ea-adc1-0242ac120002",
+	"sessionId": "d5ab3356-f4b4-11ea-adc1-0242ac120002", - идентификатор клиента
+}
+```
+### Пример ответа
+```
+{
+	"accessToken": "someAccessToken.In.JWTFormat",
+	"refreshToken": "someStringInBase64Format==",
+	"RqUid": "d5ab3356-f4b4-11ea-adc1-0242ac120002",
+}
+```
+## /v1/auth/refresh
+| Параметр  | Значение  | 
+|:----------|:----------|
+| Method    | POST      |
+| Authorization    | - |
+|Query parameters|- 	 |
+
+- Проверка валидности (подпись + время жизни) refresh jwt токена переданного в body refreshToken, если не валидный вернуть ошибку 401,
+- При получении запроса осуществляет поиск токена переданного в body в таблице UserRefreshToken с сессией, переданной в параметре sessionId в body, если не найден вернуть ошибку 401,
+- Проверяем что пользователь со статусом Approved, если не найден вернуть ошибку 401
+- Генерируем AccessToken, RefreshToken
+- Удалить запись из таблицы RefreshToken по переданному sessionId
+- RefreshToken c переданным sessionId записать в БД
+- Вернуть в ответ AccessToken и RefreshToken
+
+### Пример запроса
+
+```
+{
+	"RqUid": "d5ab3356-f4b4-11ea-adc1-0242ac120002",
+	"sessionId": "d5ab3356-f4b4-11ea-adc1-0242ac120002", - идентификатор клиента
+	"refreshToken": "refresh-roken-jwt"
 }
 ```
 ### Пример ответа
